@@ -32,3 +32,13 @@ Use the official download feature for protected services. The helper does not by
 python -m unittest discover -s tests
 ```
 
+## Supported sites
+
+The helper uses the extractors included in your installed yt-dlp version. Browse the [upstream supported-sites list](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) for names and examples, including YouTube, Vimeo and Internet Archive. Support varies by URL and can change.
+
+```sh
+python scripts/sites.py --list
+python scripts/sites.py --check "URL"
+```
+
+The list is generated locally from yt-dlp. The check requests metadata without downloading the video. Update yt-dlp with `python -m pip install -U yt-dlp` to refresh the available extractors. Some sites use the generic extractor and may work even if they are not listed. A successful check does not guarantee a completed download.
