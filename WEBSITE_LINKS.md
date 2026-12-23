@@ -1,225 +1,225 @@
 # Website links
 
-Click a website name to open it in your browser. These links are reported or previously supplied and have not been tested. Availability, identity and download permission may vary. A search link is provided where no URL was recorded.
+Links request a new tab. Some Markdown viewers may ignore this setting. The standalone HTML copy opens links in a new tab. These links are reported or previously supplied and have not been tested. Availability, identity and download permission may vary. A search link is provided where no URL was recorded.
 
 ## Movie websites
 
-- [10xFlix](<https://10xflix.help/>)
-- [5MovieRulz](<https://5movierulz.house/>)
-- [7StarHD](<https://7starhdcom.com/>)
-- [9xFlix (search)](<https://www.google.com/search?q=9xFlix%20website>)
-- [9xMovies (search)](<https://www.google.com/search?q=9xMovies%20website>)
-- [AnimeAcademy](<https://animeacademy.in/>)
-- [AnimeFlix (search)](<https://www.google.com/search?q=AnimeFlix%20website>)
-- [AnimeSalt](<https://animesalt.com/>)
-- [AnimeWorld India](<https://animeworld-india.me/>)
-- [Bolly4u](<https://bolly4u.fitness/>)
-- [BollyFlix](<https://bollyflix.photo/>) · [bollyflix.dance](<https://bollyflix.dance/>) · [thebollyflix.co.in](<https://thebollyflix.co.in/m/>)
-- [BoredFlix](<https://boredflix.com/>)
-- [Cuevana](<https://cuevana3.vip/>)
-- [DesiCinema](<https://www.desicinema.org/>)
-- [DotMovie](<https://dotmovie.mobi/>)
-- [DotMovies](<https://dotmovies.ac/>)
-- [DownloadHub](<https://d12.downloadhub.food/>) · [downloadhub.gratis](<https://downloadhub.gratis/>)
-- [FilmMP4](<https://filmmp4.com/>)
-- [FilmSaw](<https://filmsaw.com/>)
-- [FilmSVC](<https://filmsvc.com/>)
-- [Filmton](<https://filmton.info/>)
-- [Filmy4wap (search)](<https://www.google.com/search?q=Filmy4wap%20website>)
-- [FilmyCab](<https://filmycab.store/>) · [filmycab.us](<https://filmycab.us/>)
-- [FilmyFly](<https://filmyfly.immo/>) · [filmyfly.ml](<https://filmyfly.ml/?utm=mn1>) · [filmyfly.green](<https://filmyfly.green/>) · [filmyfly.broker](<https://filmyfly.broker/>)
-- [FilmyHunk](<https://filmyhunkcom.live/>)
-- [FilmyWap (search)](<https://www.google.com/search?q=FilmyWap%20website>)
-- [FilmyZilla](<https://filmyzilla56.com/>) · [filmyzilla72.com](<https://filmyzilla72.com/>)
-- [FlixBaba](<https://flixbaba.net/>)
-- [FlixMomo](<https://flixmomo.org/>)
-- [FMovies](<https://fmovies-co.net/>)
-- [HDHub4u](<https://new8.hdhub4u.cl/>) · [new1.hdhub4u.af](<https://new1.hdhub4u.af/>) · [hdhub4u.fail](<https://hdhub4u.fail/>) · [hdhub4u.sb](<https://hdhub4u.sb/>) · [new3.hdhub4u.free](<https://new3.hdhub4u.free/>)
-- [HDKing](<https://hdking.pet/>)
-- [HDMovie2](<https://newhdmovie2.city/>) · [hdmovie2.app](<https://hdmovie2.app/>)
-- [HDMovie2-st](<https://hdmovie2.st/>)
-- [HDMovieHub](<https://hdmoviehub.trade/>)
-- [HDMovies4u (search)](<https://www.google.com/search?q=HDMovies4u%20website>)
-- [HDTodayz](<https://hdtodayz.org/>)
-- [India4Movies](<https://go7.india4movies.net/>) · [go5.india4movies.net](<https://go5.india4movies.net/>)
-- [KatMovieHD](<https://katmoviehd.com/>)
-- [KuttyMovies](<https://kuttymovies.green/>)
-- [MKVCinemas](<https://mkvcinemas.bz/>) · [mkvcinemas.nz](<https://mkvcinemas.nz/>)
-- [MKVPoint](<https://mkvpoint.com/>)
-- [MovieKids](<https://moviekids.bz/>)
-- [MovieMad](<https://moviemad.meme/>)
-- [MovieMaze](<https://moviemaze.cc/>)
-- [MovieRulz](<https://watchmovierulz.limo/>)
-- [Movies4u](<https://movies4u.as/>) · [movies4u.vip](<https://movies4u.vip/>)
-- [MoviesDrive](<https://new7.moviesdrive.cyou/?utm=2>) · [moviesdrives.bid](<https://moviesdrives.bid/>)
-- [MoviesDum](<https://moviesdum.com/>)
-- [MoviesFlix](<https://moviesflix.xyz/>)
-- [MoviesLeech](<https://moviesleech.club/>)
-- [MoviesVerse](<https://moviesverse.com/>) · [pmoviesverse.in](<https://pmoviesverse.in/>)
-- [MoviezGuru](<https://moviezguru.guru/>)
-- [MP4File](<https://mp4file.xyz/>)
-- [MP4Movie](<https://mp4movie.club/>) · [mp4movie.me](<https://mp4movie.me/>)
-- [MP4Moviez](<https://mp4moviez.rip/>)
-- [Net77](<https://net77.cc/home>)
-- [PelisFlix](<https://pelisflix1.ink/>)
-- [SFlix](<https://sflix.today/>)
-- [StreamingUnity](<https://streamingunity.co/>)
-- [TamilRockers (search)](<https://www.google.com/search?q=TamilRockers%20website>)
-- [TheMoviesFlix](<https://themoviesflix.com.mx/>)
-- [Toono](<https://toono.in/>)
-- [VegaMovie](<https://vegamovie.co.in/>)
-- [VegaMovies](<https://vegamovies.io/>) · [vega-movies.video](<https://vega-movies.video/>) · [vega-movies.cc](<https://vega-movies.cc/>)
-- [WatchAnimeWorld](<https://watchanimeworld.in/>)
-- [WMovies](<https://wmovies.one/>)
-- [World4uFree](<https://world4ufree.style/>)
+- <a href="https://10xflix.help/" target="_blank">10xFlix</a>
+- <a href="https://5movierulz.house/" target="_blank">5MovieRulz</a>
+- <a href="https://7starhdcom.com/" target="_blank">7StarHD</a>
+- <a href="https://www.google.com/search?q=9xFlix%20website" target="_blank">9xFlix (search)</a>
+- <a href="https://www.google.com/search?q=9xMovies%20website" target="_blank">9xMovies (search)</a>
+- <a href="https://animeacademy.in/" target="_blank">AnimeAcademy</a>
+- <a href="https://www.google.com/search?q=AnimeFlix%20website" target="_blank">AnimeFlix (search)</a>
+- <a href="https://animesalt.com/" target="_blank">AnimeSalt</a>
+- <a href="https://animeworld-india.me/" target="_blank">AnimeWorld India</a>
+- <a href="https://bolly4u.fitness/" target="_blank">Bolly4u</a>
+- <a href="https://bollyflix.photo/" target="_blank">BollyFlix</a> · <a href="https://bollyflix.dance/" target="_blank">bollyflix.dance</a> · <a href="https://thebollyflix.co.in/m/" target="_blank">thebollyflix.co.in</a>
+- <a href="https://boredflix.com/" target="_blank">BoredFlix</a>
+- <a href="https://cuevana3.vip/" target="_blank">Cuevana</a>
+- <a href="https://www.desicinema.org/" target="_blank">DesiCinema</a>
+- <a href="https://dotmovie.mobi/" target="_blank">DotMovie</a>
+- <a href="https://dotmovies.ac/" target="_blank">DotMovies</a>
+- <a href="https://d12.downloadhub.food/" target="_blank">DownloadHub</a> · <a href="https://downloadhub.gratis/" target="_blank">downloadhub.gratis</a>
+- <a href="https://filmmp4.com/" target="_blank">FilmMP4</a>
+- <a href="https://filmsaw.com/" target="_blank">FilmSaw</a>
+- <a href="https://filmsvc.com/" target="_blank">FilmSVC</a>
+- <a href="https://filmton.info/" target="_blank">Filmton</a>
+- <a href="https://www.google.com/search?q=Filmy4wap%20website" target="_blank">Filmy4wap (search)</a>
+- <a href="https://filmycab.store/" target="_blank">FilmyCab</a> · <a href="https://filmycab.us/" target="_blank">filmycab.us</a>
+- <a href="https://filmyfly.immo/" target="_blank">FilmyFly</a> · <a href="https://filmyfly.ml/?utm=mn1" target="_blank">filmyfly.ml</a> · <a href="https://filmyfly.green/" target="_blank">filmyfly.green</a> · <a href="https://filmyfly.broker/" target="_blank">filmyfly.broker</a>
+- <a href="https://filmyhunkcom.live/" target="_blank">FilmyHunk</a>
+- <a href="https://www.google.com/search?q=FilmyWap%20website" target="_blank">FilmyWap (search)</a>
+- <a href="https://filmyzilla56.com/" target="_blank">FilmyZilla</a> · <a href="https://filmyzilla72.com/" target="_blank">filmyzilla72.com</a>
+- <a href="https://flixbaba.net/" target="_blank">FlixBaba</a>
+- <a href="https://flixmomo.org/" target="_blank">FlixMomo</a>
+- <a href="https://fmovies-co.net/" target="_blank">FMovies</a>
+- <a href="https://new8.hdhub4u.cl/" target="_blank">HDHub4u</a> · <a href="https://new1.hdhub4u.af/" target="_blank">new1.hdhub4u.af</a> · <a href="https://hdhub4u.fail/" target="_blank">hdhub4u.fail</a> · <a href="https://hdhub4u.sb/" target="_blank">hdhub4u.sb</a> · <a href="https://new3.hdhub4u.free/" target="_blank">new3.hdhub4u.free</a>
+- <a href="https://hdking.pet/" target="_blank">HDKing</a>
+- <a href="https://newhdmovie2.city/" target="_blank">HDMovie2</a> · <a href="https://hdmovie2.app/" target="_blank">hdmovie2.app</a>
+- <a href="https://hdmovie2.st/" target="_blank">HDMovie2-st</a>
+- <a href="https://hdmoviehub.trade/" target="_blank">HDMovieHub</a>
+- <a href="https://www.google.com/search?q=HDMovies4u%20website" target="_blank">HDMovies4u (search)</a>
+- <a href="https://hdtodayz.org/" target="_blank">HDTodayz</a>
+- <a href="https://go7.india4movies.net/" target="_blank">India4Movies</a> · <a href="https://go5.india4movies.net/" target="_blank">go5.india4movies.net</a>
+- <a href="https://katmoviehd.com/" target="_blank">KatMovieHD</a>
+- <a href="https://kuttymovies.green/" target="_blank">KuttyMovies</a>
+- <a href="https://mkvcinemas.bz/" target="_blank">MKVCinemas</a> · <a href="https://mkvcinemas.nz/" target="_blank">mkvcinemas.nz</a>
+- <a href="https://mkvpoint.com/" target="_blank">MKVPoint</a>
+- <a href="https://moviekids.bz/" target="_blank">MovieKids</a>
+- <a href="https://moviemad.meme/" target="_blank">MovieMad</a>
+- <a href="https://moviemaze.cc/" target="_blank">MovieMaze</a>
+- <a href="https://watchmovierulz.limo/" target="_blank">MovieRulz</a>
+- <a href="https://movies4u.as/" target="_blank">Movies4u</a> · <a href="https://movies4u.vip/" target="_blank">movies4u.vip</a>
+- <a href="https://new7.moviesdrive.cyou/?utm=2" target="_blank">MoviesDrive</a> · <a href="https://moviesdrives.bid/" target="_blank">moviesdrives.bid</a>
+- <a href="https://moviesdum.com/" target="_blank">MoviesDum</a>
+- <a href="https://moviesflix.xyz/" target="_blank">MoviesFlix</a>
+- <a href="https://moviesleech.club/" target="_blank">MoviesLeech</a>
+- <a href="https://moviesverse.com/" target="_blank">MoviesVerse</a> · <a href="https://pmoviesverse.in/" target="_blank">pmoviesverse.in</a>
+- <a href="https://moviezguru.guru/" target="_blank">MoviezGuru</a>
+- <a href="https://mp4file.xyz/" target="_blank">MP4File</a>
+- <a href="https://mp4movie.club/" target="_blank">MP4Movie</a> · <a href="https://mp4movie.me/" target="_blank">mp4movie.me</a>
+- <a href="https://mp4moviez.rip/" target="_blank">MP4Moviez</a>
+- <a href="https://net77.cc/home" target="_blank">Net77</a>
+- <a href="https://pelisflix1.ink/" target="_blank">PelisFlix</a>
+- <a href="https://sflix.today/" target="_blank">SFlix</a>
+- <a href="https://streamingunity.co/" target="_blank">StreamingUnity</a>
+- <a href="https://www.google.com/search?q=TamilRockers%20website" target="_blank">TamilRockers (search)</a>
+- <a href="https://themoviesflix.com.mx/" target="_blank">TheMoviesFlix</a>
+- <a href="https://toono.in/" target="_blank">Toono</a>
+- <a href="https://vegamovie.co.in/" target="_blank">VegaMovie</a>
+- <a href="https://vegamovies.io/" target="_blank">VegaMovies</a> · <a href="https://vega-movies.video/" target="_blank">vega-movies.video</a> · <a href="https://vega-movies.cc/" target="_blank">vega-movies.cc</a>
+- <a href="https://watchanimeworld.in/" target="_blank">WatchAnimeWorld</a>
+- <a href="https://wmovies.one/" target="_blank">WMovies</a>
+- <a href="https://world4ufree.style/" target="_blank">World4uFree</a>
 
 ## Publisher and archive platforms
 
-- [Blender Studio](<https://studio.blender.org/films/>)
-- [Dailymotion](<https://www.dailymotion.com/>)
-- [DPLA](<https://dp.la/>)
-- [DVIDS](<https://www.dvidshub.net/>)
-- [Europeana](<https://www.europeana.eu/en/collections/topic/14-film>)
-- [Internet Archive](<https://archive.org/details/movies>)
-- [Library of Congress](<https://www.loc.gov/collections/national-screening-room/>)
-- [NASA Images](<https://images.nasa.gov/>)
-- [National Park Service](<https://www.nps.gov/media/multimedia-search.htm>)
-- [Pexels](<https://www.pexels.com/videos/>)
-- [Pixabay](<https://pixabay.com/videos/>)
-- [US National Archives](<https://www.archives.gov/research/motion-pictures>)
-- [Vimeo](<https://vimeo.com/>)
-- [Wikimedia Commons](<https://commons.wikimedia.org/wiki/Category:Videos>)
-- [YouTube](<https://www.youtube.com/>)
+- <a href="https://studio.blender.org/films/" target="_blank">Blender Studio</a>
+- <a href="https://www.dailymotion.com/" target="_blank">Dailymotion</a>
+- <a href="https://dp.la/" target="_blank">DPLA</a>
+- <a href="https://www.dvidshub.net/" target="_blank">DVIDS</a>
+- <a href="https://www.europeana.eu/en/collections/topic/14-film" target="_blank">Europeana</a>
+- <a href="https://archive.org/details/movies" target="_blank">Internet Archive</a>
+- <a href="https://www.loc.gov/collections/national-screening-room/" target="_blank">Library of Congress</a>
+- <a href="https://images.nasa.gov/" target="_blank">NASA Images</a>
+- <a href="https://www.nps.gov/media/multimedia-search.htm" target="_blank">National Park Service</a>
+- <a href="https://www.pexels.com/videos/" target="_blank">Pexels</a>
+- <a href="https://pixabay.com/videos/" target="_blank">Pixabay</a>
+- <a href="https://www.archives.gov/research/motion-pictures" target="_blank">US National Archives</a>
+- <a href="https://vimeo.com/" target="_blank">Vimeo</a>
+- <a href="https://commons.wikimedia.org/wiki/Category:Videos" target="_blank">Wikimedia Commons</a>
+- <a href="https://www.youtube.com/" target="_blank">YouTube</a>
 
 ## Adult video websites
 
-- [3Movs](<https://www.3movs.com/>)
-- [4Tube](<https://www.4tube.com/>)
-- [AbbyWinters](<https://www.abbywinters.com/>)
-- [All Japanese Pass](<https://join.alljapanesepass.com/>)
-- [AlohaTube](<https://www.alohatube.com/>)
-- [BadoinkVR](<https://badoinkvr.com/>)
-- [Bang](<https://www.bang.com/>)
-- [BangBros](<https://landing.bangbrosnetwork.com/>)
-- [Beeg](<https://beeg.com/>)
-- [Bellesa](<https://www.bellesa.co/>)
-- [BigPorn](<https://www.bigporn.com/>)
-- [BigXVideos](<https://bigxvideos.com/>)
-- [BravoTube](<https://bravotube.net/>)
-- [Brazzers](<https://landing.brazzersnetwork.com/>)
-- [CamOnster](<https://camonster.com/>)
-- [ChumVideo](<https://chumvideo.com/>)
-- [Clips4Sale](<https://www.clips4sale.com/>)
-- [ColliderPorn](<https://colliderporn.com/>)
-- [CumLouder](<https://www.cumlouder.com/>)
-- [CzechVR](<https://www.czechvr.com/>)
-- [Digital Playground](<https://www.digitalplayground.com/>)
-- [DinoTube](<https://www.dinotube.com/>)
-- [DorcelClub](<https://www.dorcelclub.com/>)
-- [DrTuber](<https://drtuber.com/>)
-- [ElegantAngel](<https://www.elegantangel.com/>)
-- [Empflix](<https://empflix.com/>)
-- [EPorner](<https://www.eporner.com/>)
-- [ExtremeTube](<https://extremetube.com/>)
-- [Fapdu](<https://fapdu.com/>)
-- [ForHerTube](<https://www.forhertube.com/>)
-- [FrolicMe](<https://www.frolicme.com/>)
-- [Fuq](<https://www.fuq.com/>)
-- [Gay0Day](<https://gay0day.com/>)
-- [GayMaleTube](<https://www.gaymaletube.com/>)
-- [GayTube](<https://gaytube.com/>)
-- [GayXO](<https://www.gayxo.com/>)
-- [GirlsWay](<https://www.girlsway.com/>)
-- [GrannyTube](<https://www.grannytube.net/>)
-- [HomemadeGalore](<https://www.homemadegalore.com/>)
-- [HomePornKing](<https://www.homepornking.com/>)
-- [HotPornTubes](<https://www.hotporntubes.com/>)
-- [HQPorn](<https://hqporn.xxx/>)
-- [IPornTV](<https://iporntv.net/>)
-- [IXXX](<https://www.ixxx.com/>)
-- [JavHD](<https://enter.javhd.com/>)
-- [JennyMovies](<https://www.jennymovies.com/>)
-- [JustPorn](<https://www.justporn.com/>)
-- [KeezMovies](<https://keezmovies.com/>)
-- [Lesbify](<https://lesbify.com/>)
-- [LesbosLand](<https://lesbosland.com/>)
-- [LetsPorn](<https://letsporn.com/>)
-- [LoveHomePorn](<https://lovehomeporn.com/>)
-- [MatureTube](<https://www.maturetube.com/>)
-- [MegaTube](<https://www.megatube.xxx/>)
-- [MilfMovs](<https://www.milfmovs.com/>)
-- [MilfPorn](<https://www.milfporn.tv/>)
-- [Milfy](<https://www.milfy.com/>)
-- [Mofos](<https://landing.mofosnetwork.com/>)
-- [MofoSex](<https://mofosex.com/>)
-- [Mopoga](<https://mopoga.com/>)
-- [MrSkin](<https://mrskin.com/>)
-- [NastyVideoTube](<https://nastyvideotube.com/>)
-- [NaughtyAmerica](<https://natour.naughtyamerica.com/>)
-- [NewSensations](<https://join.newsensations.com/>)
-- [Nuvid](<https://nuvid.com/>)
-- [Ok](<https://ok.xxx/>)
-- [PerfectGirls](<https://www.perfectgirls.xxx/>)
-- [PervClips](<https://pervclips.com/>)
-- [Porn](<https://www.porn.com/>)
-- [Porn300](<https://www.porn300.com/>)
-- [PornDoe](<https://porndoe.com/>)
-- [PornHat](<https://www.pornhat.com/>)
-- [PornHub](<https://www.pornhub.com/>)
-- [Pornicom](<https://pornicom.com/>)
-- [PornID](<https://www.pornid.xxx/>)
-- [PornMD](<https://pornmd.com/>)
-- [PornMovies](<https://pornomovies.com/>)
-- [PornOne](<https://pornone.com/>)
-- [Pornorama](<https://pornorama.com/>)
-- [Pornoxo](<https://pornoxo.com/>)
-- [PornoYaz](<https://pornyaz.com/>)
-- [PornTube](<https://porntube.com/>)
-- [PussySpace](<https://www.pussyspace.com/>)
-- [Qorno](<https://www.qorno.com/>)
-- [Reality Kings](<https://landing.rk.com/>)
-- [RedTube](<https://www.redtube.com/>)
-- [SexLikeReal](<https://www.sexlikereal.com/>)
-- [SexVid](<https://www.sexvid.xxx/>)
-- [Shameless](<https://shameless.com/>)
-- [SpankBang](<https://spankbang.com/>)
-- [SpankWire](<https://spankwire.com/>)
-- [SuperPorn](<https://www.superporn.com/>)
-- [Sxyprn](<https://sxyprn.com/>)
-- [TeamSkeet](<https://join.teamskeet.com/>)
-- [Thumbzilla](<https://thumbzilla.com/>)
-- [Tiava](<https://www.tiava.com/>)
-- [TnaFlix](<https://www.tnaflix.com/>)
-- [Tube8](<https://www.tube8.com/>)
-- [TubeGalore](<https://www.tubegalore.com/>)
-- [TubePleasure](<https://tubepleasure.com/>)
-- [TuberWolf](<https://tubewolf.com/>)
-- [TubeV](<https://www.tubev.sex/>)
-- [Twistys](<https://landing.twistysnetwork.com/>)
-- [VideosZ](<https://www.videosz.com/>)
-- [Visions3X](<https://visions3x.com/>)
-- [Vjav](<https://vjav.com/>)
-- [VRBangers](<https://vrbangers.com/>)
-- [VRPorn](<https://vrporn.com/>)
-- [VRSmash](<https://www.vrsmash.com/>)
-- [Vube](<https://vube.com/>)
-- [Xbabe](<https://xbabe.com/>)
-- [XCafe](<https://xcafe.com/>)
-- [XGroovy](<https://xgroovy.com/>)
-- [xHamster](<https://xhamster.com/>)
-- [XNXX](<https://www.xnxx.com/>)
-- [XTube](<https://xtube.com/>)
-- [xVideos](<https://www.xvideos.com/>)
-- [YouJizz](<https://www.youjizz.com/>)
-- [YouPorn](<https://www.youporn.com/>)
-- [ZbPorn](<https://zbporn.com/>)
-- [Zenra](<https://www.zenra.net/>)
-- [ZZZTube](<https://zzztube.com/>)
-- [MovieFap](<https://moviefap.com/>)
+- <a href="https://www.3movs.com/" target="_blank">3Movs</a>
+- <a href="https://www.4tube.com/" target="_blank">4Tube</a>
+- <a href="https://www.abbywinters.com/" target="_blank">AbbyWinters</a>
+- <a href="https://join.alljapanesepass.com/" target="_blank">All Japanese Pass</a>
+- <a href="https://www.alohatube.com/" target="_blank">AlohaTube</a>
+- <a href="https://badoinkvr.com/" target="_blank">BadoinkVR</a>
+- <a href="https://www.bang.com/" target="_blank">Bang</a>
+- <a href="https://landing.bangbrosnetwork.com/" target="_blank">BangBros</a>
+- <a href="https://beeg.com/" target="_blank">Beeg</a>
+- <a href="https://www.bellesa.co/" target="_blank">Bellesa</a>
+- <a href="https://www.bigporn.com/" target="_blank">BigPorn</a>
+- <a href="https://bigxvideos.com/" target="_blank">BigXVideos</a>
+- <a href="https://bravotube.net/" target="_blank">BravoTube</a>
+- <a href="https://landing.brazzersnetwork.com/" target="_blank">Brazzers</a>
+- <a href="https://camonster.com/" target="_blank">CamOnster</a>
+- <a href="https://chumvideo.com/" target="_blank">ChumVideo</a>
+- <a href="https://www.clips4sale.com/" target="_blank">Clips4Sale</a>
+- <a href="https://colliderporn.com/" target="_blank">ColliderPorn</a>
+- <a href="https://www.cumlouder.com/" target="_blank">CumLouder</a>
+- <a href="https://www.czechvr.com/" target="_blank">CzechVR</a>
+- <a href="https://www.digitalplayground.com/" target="_blank">Digital Playground</a>
+- <a href="https://www.dinotube.com/" target="_blank">DinoTube</a>
+- <a href="https://www.dorcelclub.com/" target="_blank">DorcelClub</a>
+- <a href="https://drtuber.com/" target="_blank">DrTuber</a>
+- <a href="https://www.elegantangel.com/" target="_blank">ElegantAngel</a>
+- <a href="https://empflix.com/" target="_blank">Empflix</a>
+- <a href="https://www.eporner.com/" target="_blank">EPorner</a>
+- <a href="https://extremetube.com/" target="_blank">ExtremeTube</a>
+- <a href="https://fapdu.com/" target="_blank">Fapdu</a>
+- <a href="https://www.forhertube.com/" target="_blank">ForHerTube</a>
+- <a href="https://www.frolicme.com/" target="_blank">FrolicMe</a>
+- <a href="https://www.fuq.com/" target="_blank">Fuq</a>
+- <a href="https://gay0day.com/" target="_blank">Gay0Day</a>
+- <a href="https://www.gaymaletube.com/" target="_blank">GayMaleTube</a>
+- <a href="https://gaytube.com/" target="_blank">GayTube</a>
+- <a href="https://www.gayxo.com/" target="_blank">GayXO</a>
+- <a href="https://www.girlsway.com/" target="_blank">GirlsWay</a>
+- <a href="https://www.grannytube.net/" target="_blank">GrannyTube</a>
+- <a href="https://www.homemadegalore.com/" target="_blank">HomemadeGalore</a>
+- <a href="https://www.homepornking.com/" target="_blank">HomePornKing</a>
+- <a href="https://www.hotporntubes.com/" target="_blank">HotPornTubes</a>
+- <a href="https://hqporn.xxx/" target="_blank">HQPorn</a>
+- <a href="https://iporntv.net/" target="_blank">IPornTV</a>
+- <a href="https://www.ixxx.com/" target="_blank">IXXX</a>
+- <a href="https://enter.javhd.com/" target="_blank">JavHD</a>
+- <a href="https://www.jennymovies.com/" target="_blank">JennyMovies</a>
+- <a href="https://www.justporn.com/" target="_blank">JustPorn</a>
+- <a href="https://keezmovies.com/" target="_blank">KeezMovies</a>
+- <a href="https://lesbify.com/" target="_blank">Lesbify</a>
+- <a href="https://lesbosland.com/" target="_blank">LesbosLand</a>
+- <a href="https://letsporn.com/" target="_blank">LetsPorn</a>
+- <a href="https://lovehomeporn.com/" target="_blank">LoveHomePorn</a>
+- <a href="https://www.maturetube.com/" target="_blank">MatureTube</a>
+- <a href="https://www.megatube.xxx/" target="_blank">MegaTube</a>
+- <a href="https://www.milfmovs.com/" target="_blank">MilfMovs</a>
+- <a href="https://www.milfporn.tv/" target="_blank">MilfPorn</a>
+- <a href="https://www.milfy.com/" target="_blank">Milfy</a>
+- <a href="https://landing.mofosnetwork.com/" target="_blank">Mofos</a>
+- <a href="https://mofosex.com/" target="_blank">MofoSex</a>
+- <a href="https://mopoga.com/" target="_blank">Mopoga</a>
+- <a href="https://mrskin.com/" target="_blank">MrSkin</a>
+- <a href="https://nastyvideotube.com/" target="_blank">NastyVideoTube</a>
+- <a href="https://natour.naughtyamerica.com/" target="_blank">NaughtyAmerica</a>
+- <a href="https://join.newsensations.com/" target="_blank">NewSensations</a>
+- <a href="https://nuvid.com/" target="_blank">Nuvid</a>
+- <a href="https://ok.xxx/" target="_blank">Ok</a>
+- <a href="https://www.perfectgirls.xxx/" target="_blank">PerfectGirls</a>
+- <a href="https://pervclips.com/" target="_blank">PervClips</a>
+- <a href="https://www.porn.com/" target="_blank">Porn</a>
+- <a href="https://www.porn300.com/" target="_blank">Porn300</a>
+- <a href="https://porndoe.com/" target="_blank">PornDoe</a>
+- <a href="https://www.pornhat.com/" target="_blank">PornHat</a>
+- <a href="https://www.pornhub.com/" target="_blank">PornHub</a>
+- <a href="https://pornicom.com/" target="_blank">Pornicom</a>
+- <a href="https://www.pornid.xxx/" target="_blank">PornID</a>
+- <a href="https://pornmd.com/" target="_blank">PornMD</a>
+- <a href="https://pornomovies.com/" target="_blank">PornMovies</a>
+- <a href="https://pornone.com/" target="_blank">PornOne</a>
+- <a href="https://pornorama.com/" target="_blank">Pornorama</a>
+- <a href="https://pornoxo.com/" target="_blank">Pornoxo</a>
+- <a href="https://pornyaz.com/" target="_blank">PornoYaz</a>
+- <a href="https://porntube.com/" target="_blank">PornTube</a>
+- <a href="https://www.pussyspace.com/" target="_blank">PussySpace</a>
+- <a href="https://www.qorno.com/" target="_blank">Qorno</a>
+- <a href="https://landing.rk.com/" target="_blank">Reality Kings</a>
+- <a href="https://www.redtube.com/" target="_blank">RedTube</a>
+- <a href="https://www.sexlikereal.com/" target="_blank">SexLikeReal</a>
+- <a href="https://www.sexvid.xxx/" target="_blank">SexVid</a>
+- <a href="https://shameless.com/" target="_blank">Shameless</a>
+- <a href="https://spankbang.com/" target="_blank">SpankBang</a>
+- <a href="https://spankwire.com/" target="_blank">SpankWire</a>
+- <a href="https://www.superporn.com/" target="_blank">SuperPorn</a>
+- <a href="https://sxyprn.com/" target="_blank">Sxyprn</a>
+- <a href="https://join.teamskeet.com/" target="_blank">TeamSkeet</a>
+- <a href="https://thumbzilla.com/" target="_blank">Thumbzilla</a>
+- <a href="https://www.tiava.com/" target="_blank">Tiava</a>
+- <a href="https://www.tnaflix.com/" target="_blank">TnaFlix</a>
+- <a href="https://www.tube8.com/" target="_blank">Tube8</a>
+- <a href="https://www.tubegalore.com/" target="_blank">TubeGalore</a>
+- <a href="https://tubepleasure.com/" target="_blank">TubePleasure</a>
+- <a href="https://tubewolf.com/" target="_blank">TuberWolf</a>
+- <a href="https://www.tubev.sex/" target="_blank">TubeV</a>
+- <a href="https://landing.twistysnetwork.com/" target="_blank">Twistys</a>
+- <a href="https://www.videosz.com/" target="_blank">VideosZ</a>
+- <a href="https://visions3x.com/" target="_blank">Visions3X</a>
+- <a href="https://vjav.com/" target="_blank">Vjav</a>
+- <a href="https://vrbangers.com/" target="_blank">VRBangers</a>
+- <a href="https://vrporn.com/" target="_blank">VRPorn</a>
+- <a href="https://www.vrsmash.com/" target="_blank">VRSmash</a>
+- <a href="https://vube.com/" target="_blank">Vube</a>
+- <a href="https://xbabe.com/" target="_blank">Xbabe</a>
+- <a href="https://xcafe.com/" target="_blank">XCafe</a>
+- <a href="https://xgroovy.com/" target="_blank">XGroovy</a>
+- <a href="https://xhamster.com/" target="_blank">xHamster</a>
+- <a href="https://www.xnxx.com/" target="_blank">XNXX</a>
+- <a href="https://xtube.com/" target="_blank">XTube</a>
+- <a href="https://www.xvideos.com/" target="_blank">xVideos</a>
+- <a href="https://www.youjizz.com/" target="_blank">YouJizz</a>
+- <a href="https://www.youporn.com/" target="_blank">YouPorn</a>
+- <a href="https://zbporn.com/" target="_blank">ZbPorn</a>
+- <a href="https://www.zenra.net/" target="_blank">Zenra</a>
+- <a href="https://zzztube.com/" target="_blank">ZZZTube</a>
+- <a href="https://moviefap.com/" target="_blank">MovieFap</a>
 
 ## Adult website directories
 
-- [TopPornSites](<https://toppornsites.com/>)
+- <a href="https://toppornsites.com/" target="_blank">TopPornSites</a>
 
 ## Notes
 
