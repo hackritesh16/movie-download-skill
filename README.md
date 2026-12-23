@@ -45,13 +45,14 @@ Direct downloads resume when the server supports ranges. An optional `--sha256` 
 
 ## Coverage and limits
 
-Search queries include the user-supplied leads `new7.moviesdrive.cyou`, `moviesdrives.bid`, `filmyfly.immo` and `filmyfly.ml`, plus YouTube, Internet Archive, Vimeo, Dailymotion, Wikimedia Commons and the Library of Congress. These are search hints. They are not verified download integrations, and some may be unavailable or lack authorized files.
+The query helper generates searches for official publishers, YouTube, Vimeo, Internet Archive, Wikimedia Commons, government archives and stock video sources. Use `--year`, `--language` and `--height` to refine the first query.
 
-The [yt-dlp supported-sites list](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) changes over time. Update yt-dlp to refresh local extractors. Some pages require a browser or cannot be downloaded. Protected services may offer their own offline feature. Use only content you are authorized to download.
+The [source guide](skills/movie-finder-and-downloader/references/websites.md) lists discovery sources and explains how to verify individual download permissions. The [packaged skill](skills/movie-finder-and-downloader/README.md) includes catalog search and a direct-file downloader.
+
+The [yt-dlp supported-sites list](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) describes technical support. Availability, language and resolution vary by title. Protected services may offer their own offline feature. Only download content you are authorized to save.
 
 ## Tests
 
 ```sh
 python -m unittest discover -s tests -v
 ```
-
