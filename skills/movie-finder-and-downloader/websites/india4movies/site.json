@@ -1,0 +1,14 @@
+{
+  "name": "India4Movies",
+  "urls": [
+    "https://go7.india4movies.net/",
+    "https://go5.india4movies.net/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.dot.gov.in/static/uploads/2026/11/a1cd2a175fd66c9409e43d0f04276e63.pdf",
+    "https://www.dot.gov.in/static/uploads/2026/10/bb9c321d934f8ff179fe6119ffa9f76b.pdf"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "VegaMovies",
+  "urls": [
+    "https://vegamovies.io/",
+    "https://vega-movies.video/",
+    "https://vega-movies.cc/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.dot.gov.in/static/uploads/2026/11/a1cd2a175fd66c9409e43d0f04276e63.pdf",
+    "https://www.dot.gov.in/static/uploads/2026/10/a37101e42406f1c07828bbec143a0c10.pdf",
+    "https://www.dot.gov.in/static/uploads/2026/10/bb9c321d934f8ff179fe6119ffa9f76b.pdf"
+  ]
+}

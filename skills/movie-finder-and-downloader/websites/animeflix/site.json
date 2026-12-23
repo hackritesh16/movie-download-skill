@@ -1,0 +1,10 @@
+{
+  "name": "AnimeFlix",
+  "urls": [],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://en.wikipedia.org/wiki/FMovies"
+  ]
+}

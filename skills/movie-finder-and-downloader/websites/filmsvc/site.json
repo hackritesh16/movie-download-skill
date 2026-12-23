@@ -1,0 +1,12 @@
+{
+  "name": "FilmSVC",
+  "urls": [
+    "https://filmsvc.com/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.dot.gov.in/static/uploads/2026/10/a37101e42406f1c07828bbec143a0c10.pdf"
+  ]
+}

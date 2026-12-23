@@ -1,0 +1,12 @@
+{
+  "name": "SFlix",
+  "urls": [
+    "https://sflix.today/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.dot.gov.in/static/uploads/2026/10/bb9c321d934f8ff179fe6119ffa9f76b.pdf"
+  ]
+}

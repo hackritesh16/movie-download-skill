@@ -1,0 +1,17 @@
+{
+  "name": "FilmyFly",
+  "urls": [
+    "https://filmyfly.immo/",
+    "https://filmyfly.ml/?utm=mn1",
+    "https://filmyfly.green/",
+    "https://filmyfly.broker/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "User-provided link",
+    "https://www.dot.gov.in/static/uploads/2026/09/a5f6da92287b062bdb83454ce6a4a638.pdf",
+    "https://www.dot.gov.in/static/uploads/2026/11/a1cd2a175fd66c9409e43d0f04276e63.pdf"
+  ]
+}

@@ -7,6 +7,8 @@ description: Find authorized downloadable movies, episodes, documentaries and vi
 
 Turn the request into a title, year, type, season and episode if applicable, language, subtitle language, resolution, format and destination. Ask only when an ambiguity would materially change the selection. Defaults are in [config.json](config.json).
 
+The [website directory](websites/README.md) groups reported and user-supplied sites by name. Read relevant `site.json` files as discovery leads. Entries are unverified and do not establish download permission.
+
 ## Find and verify
 
 1. Search the web with the title, year and requested language and quality. Check the publisher or creator's official page first, then official YouTube channels, public-domain archives, Wikimedia Commons and other sources explicitly permitting downloads. Use the agent's web search and browser tools when available. The optional catalog search is `python scripts/search.py --title "Title" --year 2020 --language en --height 1080`.

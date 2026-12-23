@@ -1,0 +1,12 @@
+{
+  "name": "Wikimedia Commons",
+  "urls": [
+    "https://commons.wikimedia.org/wiki/Category:Videos"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://commons.wikimedia.org/wiki/Category:Videos"
+  ]
+}

@@ -5,7 +5,7 @@ description: Find authorized movies, episodes and videos, download available med
 
 # Find and download media
 
-Identify the title, year, language, quality and episode details when relevant. Default to 1080p and `D:\Movies\<title>\` on Windows. Use an explicit `--root` on other platforms.
+Identify the title, year, language, quality and episode details when relevant. The [website directory](skills/movie-finder-and-downloader/websites/README.md) contains unverified discovery leads grouped by site. Default to 1080p and `D:\Movies\<title>\` on Windows. Use an explicit `--root` on other platforms.
 
 1. Search the web for the title and requested language. Start with the publisher or creator, then check relevant sources in [the source guide](skills/movie-finder-and-downloader/references/websites.md). Generate search terms with `python scripts/queries.py "TITLE" --year 2020 --language Hindi --height 1080`. Omit unknown options.
 2. Search Internet Archive and Wikimedia Commons with `python skills/movie-finder-and-downloader/scripts/search.py --title "TITLE"`. Search official YouTube channels and other publisher pages with the agent's web tools. Verify the individual title, license or permission, runtime, audio and available resolution on the source page.

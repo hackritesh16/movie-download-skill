@@ -1,0 +1,12 @@
+{
+  "name": "Europeana",
+  "urls": [
+    "https://www.europeana.eu/en/collections/topic/14-film"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.europeana.eu/en/collections/topic/14-film"
+  ]
+}

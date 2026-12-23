@@ -43,6 +43,10 @@ python scripts/download_file.py "DIRECT_URL" --title "Movie Title 2025" --name "
 
 Direct downloads resume when the server supports ranges. An optional `--sha256` checks a known checksum. Existing completed files are not overwritten.
 
+## Website directory
+
+Browse the [website folders](skills/movie-finder-and-downloader/websites/README.md) for unverified discovery leads and their sources. The directory includes user-supplied addresses and publicly reported site names. It does not guarantee a working download.
+
 ## Coverage and limits
 
 The query helper generates searches for official publishers, YouTube, Vimeo, Internet Archive, Wikimedia Commons, government archives and stock video sources. Use `--year`, `--language` and `--height` to refine the first query.

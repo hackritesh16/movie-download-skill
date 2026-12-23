@@ -1,0 +1,12 @@
+{
+  "name": "Vimeo",
+  "urls": [
+    "https://vimeo.com/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://vimeo.com/"
+  ]
+}

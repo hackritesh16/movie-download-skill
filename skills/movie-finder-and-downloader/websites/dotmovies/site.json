@@ -1,0 +1,12 @@
+{
+  "name": "DotMovies",
+  "urls": [
+    "https://dotmovies.ac/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://delhihighcourt.nic.in/app/showlogo/1752239914_9fbb3940f9518556_abl_6902025.pdf/2025"
+  ]
+}

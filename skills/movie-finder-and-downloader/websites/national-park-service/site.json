@@ -1,0 +1,12 @@
+{
+  "name": "National Park Service",
+  "urls": [
+    "https://www.nps.gov/media/multimedia-search.htm"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.nps.gov/media/multimedia-search.htm"
+  ]
+}

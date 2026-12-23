@@ -1,0 +1,14 @@
+{
+  "name": "Movies4u",
+  "urls": [
+    "https://movies4u.as/",
+    "https://movies4u.vip/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://delhihighcourt.nic.in/app/showFileJudgment/AJB27072026IA182032026_150444.pdf",
+    "https://www.digit.in/news/entertainment/netflix-disney-apple-and-warner-bros-take-piracy-battle-to-delhi-hc-target-150-streaming-sites.html"
+  ]
+}

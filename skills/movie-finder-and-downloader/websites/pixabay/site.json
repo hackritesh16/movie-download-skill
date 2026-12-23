@@ -1,0 +1,12 @@
+{
+  "name": "Pixabay",
+  "urls": [
+    "https://pixabay.com/videos/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://pixabay.com/videos/"
+  ]
+}

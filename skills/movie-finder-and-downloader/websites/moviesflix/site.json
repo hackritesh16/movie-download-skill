@@ -1,0 +1,12 @@
+{
+  "name": "MoviesFlix",
+  "urls": [
+    "https://moviesflix.xyz/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.dot.gov.in/static/uploads/2026/11/a1cd2a175fd66c9409e43d0f04276e63.pdf"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Internet Archive",
+  "urls": [
+    "https://archive.org/details/movies"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://archive.org/details/movies"
+  ]
+}

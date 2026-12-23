@@ -1,0 +1,12 @@
+{
+  "name": "Dailymotion",
+  "urls": [
+    "https://www.dailymotion.com/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.dailymotion.com/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "US National Archives",
+  "urls": [
+    "https://www.archives.gov/research/motion-pictures"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.archives.gov/research/motion-pictures"
+  ]
+}

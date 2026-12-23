@@ -1,0 +1,13 @@
+{
+  "name": "MP4Movie",
+  "urls": [
+    "https://mp4movie.club/",
+    "https://mp4movie.me/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://delhihighcourt.nic.in/app/showFileJudgment/AJB27072026IA182032026_150444.pdf"
+  ]
+}
