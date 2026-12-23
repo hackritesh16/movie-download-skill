@@ -1,0 +1,16 @@
+{
+  "name": "KickAssAnime",
+  "urls": [
+    "https://kickassanime.com.es/",
+    "https://kickassanime.mx/",
+    "https://kaa.mx/",
+    "https://kaa.lt/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/",
+    "https://justindex.cc/"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AniWorld",
+  "urls": [
+    "https://aniworld.to/",
+    "https://aniworld.bz/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

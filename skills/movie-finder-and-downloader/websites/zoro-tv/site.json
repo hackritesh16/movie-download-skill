@@ -1,0 +1,14 @@
+{
+  "name": "Zoro TV",
+  "urls": [
+    "https://zorotv.ba/",
+    "https://www.zoroto.se/",
+    "https://zorotv.com.in/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

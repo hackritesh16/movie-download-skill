@@ -1,0 +1,13 @@
+{
+  "name": "AniWatch",
+  "urls": [
+    "https://aniwatch.co.at/",
+    "https://aniwatch.ca/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

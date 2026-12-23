@@ -1,0 +1,12 @@
+{
+  "name": "GoMovies Online",
+  "urls": [
+    "https://gomovies-online.link/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.derektime.com/sites-like-putlocker/"
+  ]
+}

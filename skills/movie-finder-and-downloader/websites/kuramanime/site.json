@@ -1,0 +1,12 @@
+{
+  "name": "Kuramanime",
+  "urls": [
+    "https://kuramanime.run/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

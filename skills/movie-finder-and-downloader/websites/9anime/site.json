@@ -1,0 +1,14 @@
+{
+  "name": "9anime",
+  "urls": [
+    "https://9anime.or.at/",
+    "https://9anime.me.uk/",
+    "https://9animetv.to/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

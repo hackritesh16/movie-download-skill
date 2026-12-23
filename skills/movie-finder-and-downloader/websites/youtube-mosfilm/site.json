@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Mosfilm",
+  "urls": [
+    "https://www.youtube.com/channel/UCm5U4zqpahzyNXBv5ZT51Jw"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.youtube.com/channel/UCm5U4zqpahzyNXBv5ZT51Jw"
+  ]
+}

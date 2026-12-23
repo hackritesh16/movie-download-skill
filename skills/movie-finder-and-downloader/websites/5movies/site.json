@@ -1,0 +1,12 @@
+{
+  "name": "5Movies",
+  "urls": [
+    "https://5movies.fm/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.derektime.com/sites-like-putlocker/"
+  ]
+}

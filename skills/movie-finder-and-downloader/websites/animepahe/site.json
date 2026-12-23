@@ -1,0 +1,14 @@
+{
+  "name": "AnimePahe",
+  "urls": [
+    "https://animepahe.com/",
+    "https://animepahe.ch/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/",
+    "https://animesites.net/"
+  ]
+}

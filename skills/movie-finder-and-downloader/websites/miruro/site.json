@@ -1,0 +1,13 @@
+{
+  "name": "Miruro",
+  "urls": [
+    "https://miruro.ro/",
+    "https://www.miruro.com/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

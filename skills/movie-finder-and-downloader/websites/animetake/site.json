@@ -1,0 +1,12 @@
+{
+  "name": "AnimeTake",
+  "urls": [
+    "https://animetake.tv/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

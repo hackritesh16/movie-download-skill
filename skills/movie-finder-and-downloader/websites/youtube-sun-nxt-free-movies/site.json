@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Sun NXT Free Movies",
+  "urls": [
+    "https://www.youtube.com/channel/UCcHFqzVQRM06U6OX8JDdBDA"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://touti.net/youtube/channel/UCcHFqzVQRM06U6OX8JDdBDA"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Korean Film Archive",
+  "urls": [
+    "https://eng.koreafilm.or.kr/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://eng.koreafilm.or.kr/"
+  ]
+}

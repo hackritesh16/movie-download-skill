@@ -1,0 +1,12 @@
+{
+  "name": "Anikoto",
+  "urls": [
+    "https://anikototv.to/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

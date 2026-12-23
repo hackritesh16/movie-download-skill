@@ -1,0 +1,12 @@
+{
+  "name": "AnimeFire",
+  "urls": [
+    "https://animefire.plus/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

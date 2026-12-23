@@ -1,0 +1,12 @@
+{
+  "name": "AnimeID",
+  "urls": [
+    "https://animeid.tv/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

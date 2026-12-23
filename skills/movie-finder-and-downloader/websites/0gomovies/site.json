@@ -1,0 +1,14 @@
+{
+  "name": "0gomovies",
+  "urls": [
+    "https://0gomovies.bz/",
+    "https://0gomovies.net/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.cisdem.com/resource/watch-telugu-movies-online.html",
+    "https://www.voilabits.com/malayalam-movies-download"
+  ]
+}

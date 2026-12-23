@@ -1,0 +1,12 @@
+{
+  "name": "AnimeAlpha",
+  "urls": [
+    "https://animealpha.cc/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AniCine",
+  "urls": [
+    "https://anicine.live/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

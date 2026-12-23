@@ -1,5 +1,7 @@
 # Website links
 
+[Research sources](RESEARCH_SOURCES.md)
+
 Links request a new tab. Some Markdown viewers may ignore this setting. The standalone HTML copy opens links in a new tab. These links are reported or previously supplied and have not been tested. Availability, identity and download permission may vary. A search link is provided where no URL was recorded.
 
 ## Movie websites
@@ -220,6 +222,243 @@ Links request a new tab. Some Markdown viewers may ignore this setting. The stan
 ## Adult website directories
 
 - <a href="https://toppornsites.com/" target="_blank">TopPornSites</a>
+
+<!-- researched-directory-start -->
+
+## Additional research
+
+These entries are reported leads. Links and downloads have not been tested. Search links are used when a source supplied only a name. Platform and channel entries may offer streaming or app-based offline viewing. Check the individual title for download permission.
+
+### Additional reported movie sites
+
+- <a href="https://0gomovies.bz/" target="_blank">0gomovies</a> · <a href="https://0gomovies.net/" target="_blank">0gomovies.net</a>
+- <a href="https://www.google.com/search?q=123Movies%20website" target="_blank">123Movies (search)</a>
+- <a href="https://www.google.com/search?q=1Channel%20website" target="_blank">1Channel (search)</a>
+- <a href="https://5movies.fm/" target="_blank">5Movies</a>
+- <a href="https://67movies.net/" target="_blank">67Movies</a>
+- <a href="https://7movies.ac/" target="_blank">7Movies</a>
+- <a href="https://www.google.com/search?q=Actvid%20website" target="_blank">Actvid (search)</a>
+- <a href="https://www.google.com/search?q=Afdah%20website" target="_blank">Afdah (search)</a>
+- <a href="https://afdah2.cyou/" target="_blank">Afdah2</a>
+- <a href="https://anicine.live/" target="_blank">AniCine</a>
+- <a href="https://anixx.fun/" target="_blank">Anixtv</a>
+- <a href="https://asiaflix.net/" target="_blank">asiaflix</a>
+- <a href="https://www.google.com/search?q=AZMovies%20website" target="_blank">AZMovies (search)</a>
+- <a href="https://bcine.ru/" target="_blank">BCine</a>
+- <a href="https://bharat-movies.com/" target="_blank">Bharat Movies</a>
+- <a href="https://bmovies.vip/" target="_blank">Bmovies</a>
+- <a href="https://www.google.com/search?q=Bolly2Tolly%20website" target="_blank">Bolly2Tolly (search)</a>
+- <a href="https://cinestreams.net/" target="_blank">Cine stream</a>
+- <a href="https://www.google.com/search?q=Cineb%20website" target="_blank">Cineb (search)</a>
+- <a href="https://cinemarulz.com/" target="_blank">Cinemarulz</a>
+- <a href="https://www.google.com/search?q=CMovies%20website" target="_blank">CMovies (search)</a>
+- <a href="https://cmovies.so/" target="_blank">CMoviesHD</a>
+- <a href="https://www.google.com/search?q=CouchTuner%20website" target="_blank">CouchTuner (search)</a>
+- <a href="https://www.google.com/search?q=Filmlinks4u%20website" target="_blank">Filmlinks4u (search)</a>
+- <a href="https://www.google.com/search?q=FilmXY%20website" target="_blank">FilmXY (search)</a>
+- <a href="https://flixhub.us/" target="_blank">Flixhub</a>
+- <a href="https://flixrave.me/" target="_blank">Flixrave</a>
+- <a href="https://flixtor.to/" target="_blank">Flixtor</a>
+- <a href="https://www.google.com/search?q=GoMovies%20website" target="_blank">GoMovies (search)</a>
+- <a href="https://gomovies-online.link/" target="_blank">GoMovies Online</a>
+- <a href="https://hdm.to/" target="_blank">HD Movies</a>
+- <a href="https://www.google.com/search?q=HDRezka%20website" target="_blank">HDRezka (search)</a>
+- <a href="https://www.google.com/search?q=HiMovies%20website" target="_blank">HiMovies (search)</a>
+- <a href="https://jalshamoviez.com/" target="_blank">JalshaMoviez</a> · <a href="https://jalshamoviez.in/" target="_blank">jalshamoviez.in</a>
+- <a href="https://lemovie.site/" target="_blank">Lemovie</a>
+- <a href="https://www.google.com/search?q=LetMeWatchThis%20website" target="_blank">LetMeWatchThis (search)</a>
+- <a href="https://lookmovie2.to/" target="_blank">LookMovie</a>
+- <a href="https://www.google.com/search?q=LosMovies%20website" target="_blank">LosMovies (search)</a>
+- <a href="https://moonline.tv/" target="_blank">Moonline</a>
+- <a href="https://movi47.site/" target="_blank">Movi47</a>
+- <a href="https://www.google.com/search?q=Movie4k%20website" target="_blank">Movie4k (search)</a>
+- <a href="https://www.google.com/search?q=MovieNinja%20website" target="_blank">MovieNinja (search)</a>
+- <a href="https://moviesjoy.plus/" target="_blank">MoviesJoy</a>
+- <a href="https://www.google.com/search?q=MovieTube%20website" target="_blank">MovieTube (search)</a>
+- <a href="https://www.google.com/search?q=MovieWatcher%20website" target="_blank">MovieWatcher (search)</a>
+- <a href="https://www.google.com/search?q=MyDownloadTube%20website" target="_blank">MyDownloadTube (search)</a>
+- <a href="https://www.google.com/search?q=Popcornflix%20website" target="_blank">Popcornflix (search)</a>
+- <a href="https://popcornmovies.ac/" target="_blank">PopcornMovies</a>
+- <a href="https://www.google.com/search?q=PrimeWire%20website" target="_blank">PrimeWire (search)</a>
+- <a href="https://www.google.com/search?q=Project%20Free%20TV%20website" target="_blank">Project Free TV (search)</a>
+- <a href="https://www.google.com/search?q=Putlocker%20website" target="_blank">Putlocker (search)</a>
+- <a href="https://www.google.com/search?q=SeeHD%20website" target="_blank">SeeHD (search)</a>
+- <a href="https://www.google.com/search?q=Series9%20website" target="_blank">Series9 (search)</a>
+- <a href="https://soap2day.com/" target="_blank">Soap2Day</a>
+- <a href="https://www.google.com/search?q=SolarMovie%20website" target="_blank">SolarMovie (search)</a>
+- <a href="https://www.google.com/search?q=SpaceMov%20website" target="_blank">SpaceMov (search)</a>
+- <a href="https://www.google.com/search?q=StreamLord%20website" target="_blank">StreamLord (search)</a>
+- <a href="https://www.google.com/search?q=StreamM4u%20website" target="_blank">StreamM4u (search)</a>
+- <a href="https://www.1tamilmv.de/" target="_blank">TamilMV</a>
+- <a href="https://www.google.com/search?q=Telugupalaka%20website" target="_blank">Telugupalaka (search)</a>
+- <a href="https://www.google.com/search?q=Teluguprazalu%20website" target="_blank">Teluguprazalu (search)</a>
+- <a href="https://ww2.todaypk.one/" target="_blank">TodayPK</a>
+- <a href="https://www.google.com/search?q=VidCloud%20website" target="_blank">VidCloud (search)</a>
+- <a href="https://www.google.com/search?q=Vidics%20website" target="_blank">Vidics (search)</a>
+- <a href="https://vumoo.to/" target="_blank">Vumoo</a>
+- <a href="https://vyora.fun/" target="_blank">Vyora</a>
+- <a href="https://www.google.com/search?q=WatchEpisodes%20website" target="_blank">WatchEpisodes (search)</a>
+- <a href="https://watch-free.tv/" target="_blank">WatchFree</a>
+- <a href="https://www.google.com/search?q=WatchSeries%20website" target="_blank">WatchSeries (search)</a>
+- <a href="https://ww.yesmovies.ag/" target="_blank">YesMovies</a>
+- <a href="https://yomovies.online/" target="_blank">YoMovies</a>
+- <a href="https://zxcstream.com/" target="_blank">ZXCStream</a>
+
+### Reported anime sites
+
+- <a href="https://9anime.or.at/" target="_blank">9anime</a> · <a href="https://9anime.me.uk/" target="_blank">9anime.me.uk</a> · <a href="https://9animetv.to/" target="_blank">9animetv.to</a>
+- <a href="https://9ime.live/" target="_blank">9ime</a>
+- <a href="https://allanime.to/" target="_blank">AllAnime</a> · <a href="https://allanime.day/" target="_blank">allanime.day</a>
+- <a href="https://anicloud.io/" target="_blank">Anicloud</a>
+- <a href="https://aniclover.cc/" target="_blank">AniClover</a>
+- <a href="https://anicrush.cam/" target="_blank">AniCrush</a> · <a href="https://anicrush.to/" target="_blank">anicrush.to</a>
+- <a href="https://anidap.lol/" target="_blank">AniDap</a>
+- <a href="https://anidream.to/" target="_blank">Anidream</a>
+- <a href="https://aniflix.uno/" target="_blank">aniflix</a>
+- <a href="https://anify.tv/" target="_blank">Anify</a>
+- <a href="https://anigato.lol/" target="_blank">Anigato</a>
+- <a href="https://anihosts.xyz/" target="_blank">AniHosts</a>
+- <a href="https://anikairo.sbs/" target="_blank">AniKairo</a>
+- <a href="https://anikototv.to/" target="_blank">Anikoto</a>
+- <a href="https://anilabanime.com/" target="_blank">AniLab</a>
+- <a href="https://www.animedubhindi.link/" target="_blank">Anime Dub Hindi</a>
+- <a href="https://anime-dunya.com/" target="_blank">Anime dunya</a>
+- <a href="https://anime.way2movies.vip/" target="_blank">Anime way2movies</a>
+- <a href="https://anime-loads.org/" target="_blank">Anime-Loads</a>
+- <a href="https://animealpha.cc/" target="_blank">AnimeAlpha</a>
+- <a href="https://animebee.to/" target="_blank">AnimeBee</a>
+- <a href="https://animedao.bz/" target="_blank">AnimeDao</a>
+- <a href="https://animedekho.app/" target="_blank">AnimeDekho</a>
+- <a href="https://animedex.fun/" target="_blank">AnimeDex</a>
+- <a href="https://animedrive.in/" target="_blank">AnimeDrive</a>
+- <a href="https://animefire.plus/" target="_blank">AnimeFire</a>
+- <a href="https://animefire.net/" target="_blank">AnimeFire Net</a>
+- <a href="https://www3.animeflv.net/" target="_blank">AnimeFLV</a> · <a href="https://animeflv.ac/" target="_blank">animeflv.ac</a>
+- <a href="https://animefreak.to/" target="_blank">AnimeFreak</a>
+- <a href="https://animegg.org/" target="_blank">AnimeGG</a>
+- <a href="https://animeheaven.me/" target="_blank">AnimeHeaven</a> · <a href="https://animeheaven.ru/" target="_blank">animeheaven.ru</a>
+- <a href="https://animehindi.fun/" target="_blank">animehindi</a>
+- <a href="https://animehub.ac/" target="_blank">AnimeHub</a>
+- <a href="https://animeid.tv/" target="_blank">AnimeID</a>
+- <a href="https://animeindo.lol/" target="_blank">AnimeIndo</a>
+- <a href="https://animekai.be/" target="_blank">AnimeKai</a>
+- <a href="https://animeonline.ninja/" target="_blank">AnimeOnline Ninja</a>
+- <a href="https://animeowl.top/" target="_blank">AnimeOwl</a>
+- <a href="https://animepahe.com/" target="_blank">AnimePahe</a> · <a href="https://animepahe.ch/" target="_blank">animepahe.ch</a>
+- <a href="https://animeq.net/" target="_blank">AnimeQ</a>
+- <a href="https://animerulz.in/" target="_blank">AnimeRulz</a>
+- <a href="https://www.animesaturn.cx/" target="_blank">AnimeSaturn</a>
+- <a href="https://animesuge.cz/" target="_blank">AnimeSuge</a> · <a href="https://animesuge.at/" target="_blank">animesuge.at</a> · <a href="https://anisuge.se/" target="_blank">anisuge.se</a>
+- <a href="https://animetake.tv/" target="_blank">AnimeTake</a>
+- <a href="https://animetsu.me/" target="_blank">Animetsu</a>
+- <a href="https://animetv.to/" target="_blank">AnimeTV</a> · <a href="https://animetvplus.xyz/" target="_blank">animetvplus.xyz</a>
+- <a href="https://animeunity.so/" target="_blank">AnimeUnity</a>
+- <a href="https://animevibe.wtf/" target="_blank">AnimeVibe</a>
+- <a href="https://animevyre.net/" target="_blank">AnimeVyre</a>
+- <a href="https://animeworld.so/" target="_blank">AnimeWorld</a>
+- <a href="https://animex.one/" target="_blank">AnimeX</a>
+- <a href="https://animexin.dev/" target="_blank">AnimeXin</a>
+- <a href="https://animextrons.co.in/" target="_blank">Animextrons</a>
+- <a href="https://animixplay.ba/" target="_blank">AnimixPlay</a> · <a href="https://animixplay.com.ro/" target="_blank">animixplay.com.ro</a>
+- <a href="https://anitaku.pe/" target="_blank">Anitaku</a> · <a href="https://anitaku.bz/" target="_blank">anitaku.bz</a>
+- <a href="https://anitube.vip/" target="_blank">AniTube</a>
+- <a href="https://anivault.tv/" target="_blank">Anivault</a>
+- <a href="https://aniwatch.co.at/" target="_blank">AniWatch</a> · <a href="https://aniwatch.ca/" target="_blank">aniwatch.ca</a>
+- <a href="https://aniwaves.ru/" target="_blank">Aniwave</a>
+- <a href="https://aniwitch.cc/" target="_blank">AniWitch</a>
+- <a href="https://aniworld.to/" target="_blank">AniWorld</a> · <a href="https://aniworld.bz/" target="_blank">aniworld.bz</a>
+- <a href="https://anizone.to/" target="_blank">AniZone</a>
+- <a href="https://anoboy.show/" target="_blank">Anoboy</a>
+- <a href="https://betteranime.net/" target="_blank">BetterAnime</a>
+- <a href="https://enistream.com/" target="_blank">Enistream</a>
+- <a href="https://goanimes.net/" target="_blank">GoAnimes</a>
+- <a href="https://gogoanime.or.at/" target="_blank">Gogoanime</a> · <a href="https://gogoanime.by/" target="_blank">gogoanime.by</a>
+- <a href="https://gogohd.net/" target="_blank">GoGoHD</a>
+- <a href="https://hianimes.se/" target="_blank">HiAnime</a> · <a href="https://hianime.ms/" target="_blank">hianime.ms</a> · <a href="https://hianime.dk/" target="_blank">hianime.dk</a> · <a href="https://hianimetv.su/" target="_blank">hianimetv.su</a>
+- <a href="https://hinatasoul.com/" target="_blank">Hinata Soul</a>
+- <a href="https://ichigotv.bond/" target="_blank">Ichigo tv</a>
+- <a href="https://jjba.lol/" target="_blank">JJBA</a>
+- <a href="https://jkanime.net/" target="_blank">JKAnime</a>
+- <a href="https://justanime.to/" target="_blank">JustAnime</a>
+- <a href="https://kaido.to/" target="_blank">Kaido</a>
+- <a href="https://kickassanime.com.es/" target="_blank">KickAssAnime</a> · <a href="https://kickassanime.mx/" target="_blank">kickassanime.mx</a> · <a href="https://kaa.mx/" target="_blank">kaa.mx</a> · <a href="https://kaa.lt/" target="_blank">kaa.lt</a>
+- <a href="https://kissanime.com.cv/" target="_blank">KissAnime</a>
+- <a href="https://kuramanime.run/" target="_blank">Kuramanime</a>
+- <a href="https://kuroko.cc/" target="_blank">Kuroko</a>
+- <a href="https://kurono.nl/" target="_blank">kurono</a>
+- <a href="https://lunarx.to/" target="_blank">Lunar</a>
+- <a href="https://meguanime.com/" target="_blank">Meguanime</a>
+- <a href="https://meigetsu.cc/" target="_blank">Meigetsu</a>
+- <a href="https://mikoflix.site/" target="_blank">Mikoflix</a>
+- <a href="https://miruro.ro/" target="_blank">Miruro</a> · <a href="https://www.miruro.com/" target="_blank">www.miruro.com</a>
+- <a href="https://monoschinos2.com/" target="_blank">MonosChinos</a>
+- <a href="https://nekowatch.xyz/" target="_blank">NekoWatch</a>
+- <a href="https://nestzone.site/" target="_blank">NestZone</a>
+- <a href="https://netanime.tv/" target="_blank">NetAnime</a>
+- <a href="https://nimegami.id/" target="_blank">Nimegami</a>
+- <a href="https://nontonanimeid.bio/" target="_blank">Nontonanime</a>
+- <a href="https://otakudesu.cloud/" target="_blank">Otakudesu</a>
+- <a href="https://www.rareanimes.mov/" target="_blank">RareAnimes</a>
+- <a href="https://reanime.to/" target="_blank">Re:Anime</a>
+- <a href="https://samehadaku.email/" target="_blank">Samehadaku</a> · <a href="https://samehadaku.how/" target="_blank">samehadaku.how</a>
+- <a href="https://senpaiflix.fun/" target="_blank">SenpaiFlix</a>
+- <a href="https://tioanime.com/" target="_blank">TioAnime</a>
+- <a href="https://toon-stream.site/" target="_blank">ToonStream</a>
+- <a href="https://tsukuyomi.tv/" target="_blank">Tsukuyomi</a>
+- <a href="https://watchanimez.me/" target="_blank">WatchAnimeZ</a>
+- <a href="https://wcofun.watch/" target="_blank">WCOFun</a>
+- <a href="https://weebtube.cc/" target="_blank">WeebTube</a>
+- <a href="https://yugenanime.tv/" target="_blank">YugenAnime</a>
+- <a href="https://yumezone.live/" target="_blank">Yume Zone</a>
+- <a href="https://zanora.xyz/" target="_blank">Zanora</a>
+- <a href="https://zorotv.ba/" target="_blank">Zoro TV</a> · <a href="https://www.zoroto.se/" target="_blank">www.zoroto.se</a> · <a href="https://zorotv.com.in/" target="_blank">zorotv.com.in</a>
+
+### Regional platforms and film archives
+
+- <a href="https://www.aha.video/" target="_blank">aha</a>
+- <a href="https://www.chaupal.com/" target="_blank">Chaupal</a>
+- <a href="https://einthusan.tv/" target="_blank">Einthusan</a>
+- <a href="https://hoichoi.tv/" target="_blank">hoichoi</a>
+- <a href="https://www.jiohotstar.com/" target="_blank">JioHotstar</a>
+- <a href="https://eng.koreafilm.or.kr/" target="_blank">Korean Film Archive</a>
+- <a href="https://www.manoramamax.com/" target="_blank">ManoramaMAX</a>
+- <a href="https://www.nfb.ca/" target="_blank">National Film Board of Canada</a>
+- <a href="https://play.google.com/store/apps/details?id=com.saina" target="_blank">Saina Play</a>
+- <a href="https://www.sunnxt.com/" target="_blank">Sun NXT</a>
+- <a href="https://tubitv.com/" target="_blank">Tubi</a>
+- <a href="https://www.viki.com/" target="_blank">Viki</a>
+- <a href="https://www.zee5.com/" target="_blank">ZEE5</a>
+
+### Film discovery catalogs
+
+- <a href="https://www.justwatch.com/in" target="_blank">JustWatch India</a>
+
+### YouTube channels
+
+- <a href="https://www.youtube.com/@adityacinemalu" target="_blank">YouTube Aditya Cinemalu</a>
+- <a href="https://www.youtube.com/channel/UChtEvBpe2GQkVzzxvMLLUHA" target="_blank">YouTube AP International</a>
+- <a href="https://www.youtube.com/@B4UMovies" target="_blank">YouTube B4U Movies</a>
+- <a href="https://www.youtube.com/@bollyaction" target="_blank">YouTube Bolly Action</a>
+- <a href="https://www.youtube.com/@BollyComedy" target="_blank">YouTube Bolly Comedy</a>
+- <a href="https://www.youtube.com/@bollykick" target="_blank">YouTube Bolly Kick</a>
+- <a href="https://www.youtube.com/@BollywoodPremium" target="_blank">YouTube Bollywood Premium</a>
+- <a href="https://www.youtube.com/@cinekornmovies" target="_blank">YouTube Cinekorn Movies</a>
+- <a href="https://www.youtube.com/@DRJRecordsCineplex" target="_blank">YouTube DRJ Records Cineplex</a>
+- <a href="https://www.youtube.com/channel/UCnS5MV3PRAgTGu2Y2DdGhfQ" target="_blank">YouTube Eros Universe South</a>
+- <a href="https://www.youtube.com/channel/UC3lOku-iv3S2ouKyqpyCwaw" target="_blank">YouTube Goldmines Family</a>
+- <a href="https://www.youtube.com/@goldmineshousefull" target="_blank">YouTube Goldmines Housefull</a>
+- <a href="https://www.youtube.com/@IndianHitMovies589" target="_blank">YouTube Indian Hit Movies</a>
+- <a href="https://www.youtube.com/channel/UCvH6u_Qzn5RQdz9W198umDw" target="_blank">YouTube Korean Classic Film</a>
+- <a href="https://www.youtube.com/channel/UCm5U4zqpahzyNXBv5ZT51Jw" target="_blank">YouTube Mosfilm</a>
+- <a href="https://www.youtube.com/@PenMovies" target="_blank">YouTube Pen Movies</a>
+- <a href="https://www.youtube.com/@Rajshri" target="_blank">YouTube Rajshri</a>
+- <a href="https://www.youtube.com/@SagarPictures" target="_blank">YouTube Sagar Pictures</a>
+- <a href="https://www.youtube.com/@shemaroome" target="_blank">YouTube ShemarooMe</a>
+- <a href="https://www.youtube.com/channel/UCials1wQnEN_NykYZr1048w" target="_blank">YouTube Sun NXT</a>
+- <a href="https://www.youtube.com/channel/UCcHFqzVQRM06U6OX8JDdBDA" target="_blank">YouTube Sun NXT Free Movies</a>
+- <a href="https://www.youtube.com/@Venus_Movies" target="_blank">YouTube Venus Movies</a>
+
+<!-- researched-directory-end -->
 
 ## Notes
 

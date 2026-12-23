@@ -1,0 +1,12 @@
+{
+  "name": "9ime",
+  "urls": [
+    "https://9ime.live/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

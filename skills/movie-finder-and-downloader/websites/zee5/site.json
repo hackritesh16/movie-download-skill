@@ -1,0 +1,12 @@
+{
+  "name": "ZEE5",
+  "urls": [
+    "https://www.zee5.com/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.zee5.com/"
+  ]
+}

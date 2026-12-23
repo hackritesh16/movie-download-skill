@@ -1,0 +1,13 @@
+{
+  "name": "Samehadaku",
+  "urls": [
+    "https://samehadaku.email/",
+    "https://samehadaku.how/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ManoramaMAX",
+  "urls": [
+    "https://www.manoramamax.com/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.manoramamax.com/about-us.html?lang=eng"
+  ]
+}

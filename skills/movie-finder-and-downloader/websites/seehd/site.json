@@ -1,0 +1,10 @@
+{
+  "name": "SeeHD",
+  "urls": [],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://freestreamingsite.com/"
+  ]
+}

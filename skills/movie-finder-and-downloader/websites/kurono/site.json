@@ -1,0 +1,12 @@
+{
+  "name": "kurono",
+  "urls": [
+    "https://kurono.nl/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

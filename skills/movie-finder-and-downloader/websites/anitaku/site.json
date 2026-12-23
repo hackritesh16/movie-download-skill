@@ -1,0 +1,13 @@
+{
+  "name": "Anitaku",
+  "urls": [
+    "https://anitaku.pe/",
+    "https://anitaku.bz/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

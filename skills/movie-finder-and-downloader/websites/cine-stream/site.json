@@ -1,0 +1,12 @@
+{
+  "name": "Cine stream",
+  "urls": [
+    "https://cinestreams.net/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

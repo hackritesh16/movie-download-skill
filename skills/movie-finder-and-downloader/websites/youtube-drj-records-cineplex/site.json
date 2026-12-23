@@ -1,0 +1,12 @@
+{
+  "name": "YouTube DRJ Records Cineplex",
+  "urls": [
+    "https://www.youtube.com/@DRJRecordsCineplex"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://partystuff.in/listicle/movie-channels-on-youtube"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PopcornMovies",
+  "urls": [
+    "https://popcornmovies.ac/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

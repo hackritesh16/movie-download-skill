@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Indian Hit Movies",
+  "urls": [
+    "https://www.youtube.com/@IndianHitMovies589"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://partystuff.in/listicle/movie-channels-on-youtube"
+  ]
+}

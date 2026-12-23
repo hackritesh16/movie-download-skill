@@ -1,0 +1,13 @@
+{
+  "name": "AnimixPlay",
+  "urls": [
+    "https://animixplay.ba/",
+    "https://animixplay.com.ro/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

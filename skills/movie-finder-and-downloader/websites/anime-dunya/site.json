@@ -1,0 +1,12 @@
+{
+  "name": "Anime dunya",
+  "urls": [
+    "https://anime-dunya.com/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

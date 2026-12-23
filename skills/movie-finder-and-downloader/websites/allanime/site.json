@@ -1,0 +1,13 @@
+{
+  "name": "AllAnime",
+  "urls": [
+    "https://allanime.to/",
+    "https://allanime.day/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

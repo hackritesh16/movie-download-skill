@@ -1,0 +1,12 @@
+{
+  "name": "JKAnime",
+  "urls": [
+    "https://jkanime.net/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

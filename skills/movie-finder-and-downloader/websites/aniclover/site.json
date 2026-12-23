@@ -1,0 +1,12 @@
+{
+  "name": "AniClover",
+  "urls": [
+    "https://aniclover.cc/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

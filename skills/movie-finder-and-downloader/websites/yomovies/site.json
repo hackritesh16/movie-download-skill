@@ -1,0 +1,13 @@
+{
+  "name": "YoMovies",
+  "urls": [
+    "https://yomovies.online/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.derektime.com/sites-like-putlocker/"
+  ],
+  "source_note": "Source describes this service as shut down or not working."
+}

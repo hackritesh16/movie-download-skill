@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Sun NXT",
+  "urls": [
+    "https://www.youtube.com/channel/UCials1wQnEN_NykYZr1048w"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.youtube.com/channel/UCials1wQnEN_NykYZr1048w"
+  ]
+}

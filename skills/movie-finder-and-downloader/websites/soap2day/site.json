@@ -1,0 +1,14 @@
+{
+  "name": "Soap2Day",
+  "urls": [
+    "https://soap2day.com/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.derektime.com/sites-like-putlocker/",
+    "https://freestreamingsite.com/"
+  ],
+  "source_note": "Source describes this service as shut down or not working."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "National Film Board of Canada",
+  "urls": [
+    "https://www.nfb.ca/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.nfb.ca/channels/classics/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "JioHotstar",
+  "urls": [
+    "https://www.jiohotstar.com/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.jiohotstar.com/"
+  ]
+}

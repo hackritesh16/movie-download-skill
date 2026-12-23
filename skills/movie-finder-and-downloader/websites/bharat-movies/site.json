@@ -1,0 +1,12 @@
+{
+  "name": "Bharat Movies",
+  "urls": [
+    "https://bharat-movies.com/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.voilabits.com/malayalam-movies-download"
+  ]
+}

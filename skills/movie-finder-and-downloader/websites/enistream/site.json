@@ -1,0 +1,12 @@
+{
+  "name": "Enistream",
+  "urls": [
+    "https://enistream.com/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

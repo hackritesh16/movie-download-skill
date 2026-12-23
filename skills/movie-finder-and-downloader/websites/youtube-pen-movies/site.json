@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Pen Movies",
+  "urls": [
+    "https://www.youtube.com/@PenMovies"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://partystuff.in/listicle/movie-channels-on-youtube"
+  ]
+}

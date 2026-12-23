@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Bollywood Premium",
+  "urls": [
+    "https://www.youtube.com/@BollywoodPremium"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://partystuff.in/listicle/movie-channels-on-youtube"
+  ]
+}

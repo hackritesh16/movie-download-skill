@@ -1,0 +1,12 @@
+{
+  "name": "NetAnime",
+  "urls": [
+    "https://netanime.tv/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AnimeSuge",
+  "urls": [
+    "https://animesuge.cz/",
+    "https://animesuge.at/",
+    "https://anisuge.se/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

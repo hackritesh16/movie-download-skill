@@ -1,0 +1,13 @@
+{
+  "name": "AniCrush",
+  "urls": [
+    "https://anicrush.cam/",
+    "https://anicrush.to/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

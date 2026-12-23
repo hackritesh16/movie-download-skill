@@ -1,0 +1,13 @@
+{
+  "name": "LookMovie",
+  "urls": [
+    "https://lookmovie2.to/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://www.derektime.com/sites-like-putlocker/",
+    "https://freestreamingsite.com/"
+  ]
+}

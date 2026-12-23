@@ -1,0 +1,14 @@
+{
+  "name": "AnimeTV",
+  "urls": [
+    "https://animetv.to/",
+    "https://animetvplus.xyz/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/",
+    "https://justindex.cc/"
+  ]
+}

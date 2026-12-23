@@ -1,0 +1,12 @@
+{
+  "name": "67Movies",
+  "urls": [
+    "https://67movies.net/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

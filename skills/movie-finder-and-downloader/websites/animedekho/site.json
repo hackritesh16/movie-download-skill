@@ -1,0 +1,12 @@
+{
+  "name": "AnimeDekho",
+  "urls": [
+    "https://animedekho.app/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

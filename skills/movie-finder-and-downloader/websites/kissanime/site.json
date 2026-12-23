@@ -1,0 +1,12 @@
+{
+  "name": "KissAnime",
+  "urls": [
+    "https://kissanime.com.cv/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

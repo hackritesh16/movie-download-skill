@@ -1,0 +1,13 @@
+{
+  "name": "AnimeFLV",
+  "urls": [
+    "https://www3.animeflv.net/",
+    "https://animeflv.ac/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

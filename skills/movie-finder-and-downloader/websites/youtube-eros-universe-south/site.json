@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Eros Universe South",
+  "urls": [
+    "https://www.youtube.com/channel/UCnS5MV3PRAgTGu2Y2DdGhfQ"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.youtube.com/channel/UCnS5MV3PRAgTGu2Y2DdGhfQ"
+  ]
+}

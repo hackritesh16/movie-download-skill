@@ -1,0 +1,12 @@
+{
+  "name": "Lemovie",
+  "urls": [
+    "https://lemovie.site/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

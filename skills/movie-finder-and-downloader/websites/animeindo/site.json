@@ -1,0 +1,12 @@
+{
+  "name": "AnimeIndo",
+  "urls": [
+    "https://animeindo.lol/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

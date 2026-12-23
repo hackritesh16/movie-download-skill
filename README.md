@@ -45,6 +45,8 @@ Direct downloads resume when the server supports ranges. An optional `--sha256` 
 
 ## Website directory
 
+Open [WEBSITE_LINKS.md](WEBSITE_LINKS.md) or download [website-links.html](website-links.html) for clickable links. See [research sources](RESEARCH_SOURCES.md) for coverage and limitations.
+
 Browse the [website folders](skills/movie-finder-and-downloader/websites/README.md) for unverified discovery leads and their sources. The directory includes user-supplied addresses and publicly reported site names. It does not guarantee a working download.
 
 ## Coverage and limits

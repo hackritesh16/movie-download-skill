@@ -1,0 +1,12 @@
+{
+  "name": "AnimeDao",
+  "urls": [
+    "https://animedao.bz/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

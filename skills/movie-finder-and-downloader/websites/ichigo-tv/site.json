@@ -1,0 +1,12 @@
+{
+  "name": "Ichigo tv",
+  "urls": [
+    "https://ichigotv.bond/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

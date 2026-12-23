@@ -1,0 +1,12 @@
+{
+  "name": "WatchAnimeZ",
+  "urls": [
+    "https://watchanimez.me/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

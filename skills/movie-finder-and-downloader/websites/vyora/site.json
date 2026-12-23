@@ -1,0 +1,12 @@
+{
+  "name": "Vyora",
+  "urls": [
+    "https://vyora.fun/"
+  ],
+  "category": "reported-movie-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

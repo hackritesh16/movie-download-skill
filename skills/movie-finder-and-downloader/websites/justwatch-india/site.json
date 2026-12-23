@@ -1,0 +1,12 @@
+{
+  "name": "JustWatch India",
+  "urls": [
+    "https://www.justwatch.com/in"
+  ],
+  "category": "discovery-catalog",
+  "status": "unverified",
+  "download_permission": "check linked provider",
+  "sources": [
+    "https://www.justwatch.com/in"
+  ]
+}

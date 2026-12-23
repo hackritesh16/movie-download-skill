@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Bolly Kick",
+  "urls": [
+    "https://www.youtube.com/@bollykick"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://partystuff.in/listicle/movie-channels-on-youtube"
+  ]
+}

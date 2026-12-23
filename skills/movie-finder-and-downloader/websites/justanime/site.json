@@ -1,0 +1,12 @@
+{
+  "name": "JustAnime",
+  "urls": [
+    "https://justanime.to/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://justindex.cc/"
+  ]
+}

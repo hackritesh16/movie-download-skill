@@ -1,0 +1,12 @@
+{
+  "name": "aha",
+  "urls": [
+    "https://www.aha.video/"
+  ],
+  "category": "publisher-archive-or-platform",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.aha.video/"
+  ]
+}

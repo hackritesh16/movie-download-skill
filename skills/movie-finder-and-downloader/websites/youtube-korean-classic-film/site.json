@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Korean Classic Film",
+  "urls": [
+    "https://www.youtube.com/channel/UCvH6u_Qzn5RQdz9W198umDw"
+  ],
+  "category": "youtube-channel",
+  "status": "unverified",
+  "download_permission": "check individual item",
+  "sources": [
+    "https://www.youtube.com/channel/UCvH6u_Qzn5RQdz9W198umDw"
+  ]
+}

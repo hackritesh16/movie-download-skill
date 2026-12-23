@@ -1,0 +1,15 @@
+{
+  "name": "HiAnime",
+  "urls": [
+    "https://hianimes.se/",
+    "https://hianime.ms/",
+    "https://hianime.dk/",
+    "https://hianimetv.su/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RareAnimes",
+  "urls": [
+    "https://www.rareanimes.mov/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}

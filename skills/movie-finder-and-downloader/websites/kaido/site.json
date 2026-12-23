@@ -1,0 +1,12 @@
+{
+  "name": "Kaido",
+  "urls": [
+    "https://kaido.to/"
+  ],
+  "category": "reported-anime-site",
+  "status": "unverified",
+  "download_permission": "unknown",
+  "sources": [
+    "https://animesites.net/"
+  ]
+}
