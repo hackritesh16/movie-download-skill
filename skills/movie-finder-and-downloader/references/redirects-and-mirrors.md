@@ -14,3 +14,9 @@ Use this guide when a user supplies a movie listing or asks to follow its downlo
 ## Observed example
 
 For a user-requested Demon Slayer: Infinity Castle 1080p listing, MoviesDrive led to an mdrive page. One GDFlix → MultiUp → Gofile route ended at a missing file. The listed HubCloud route led to Pixeldrain, whose download completed. The saved MKV had a 1920×1080 AVC video track and Hindi, English and Japanese audio language tags. The file name said BluRay, while the listing said WEB-DL. This is an observation about that file; hosts and availability can change.
+
+## Season archive example
+
+On the Demon Slayer Seasons 1–4 listing, the Season 1 720p ZIP and Season 3 720p ZIP led through separate mdrive pages to HubCloud and GDFlix. Check the season-specific heading before selecting a mirror. HubCloud listed PixelServer and TBOX, with MGT also listed for Season 1. The file names identified the Season 3 archive as HEVC 10-bit. The Season 1 archive name did not establish bit depth.
+
+In this check, Pixeldrain displayed its free-tier limit, the transfer attempts were canceled, and GDFlix showed a queue. Treat these as unresolved until a file is saved. A separately downloaded Season 1 archive and its extracted episode names were labeled 1080p. Check both seasons and the requested resolution before reporting completion.
