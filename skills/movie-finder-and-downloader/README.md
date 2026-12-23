@@ -1,6 +1,6 @@
 # Movie Finder and Downloader
 
-An installable, portable `SKILL.md` package for compatible ChatGPT/Codex agents. It finds authorized video sources, downloads direct media files and organizes verified files into a library.
+An installable, portable `SKILL.md` package for compatible ChatGPT/Codex agents. It finds video sources, downloads direct media files and organizes verified files into a library.
 
 ## Install
 
@@ -24,7 +24,7 @@ python scripts/download.py --help
 python -m unittest discover -s tests -v
 ```
 
-The agent verifies permissions on the source page before calling the downloader. Search results are leads, not licenses. Direct HTTPS media downloads are supported. Streaming manifests, DRM, account-only streams, paywalls and offline-only app downloads are outside the helper's scope. Downloading a video does not grant rights to redistribute it.
+The agent checks source information when available and records unknown permissions as unknown. Search results are leads, not licenses. See [redirects and mirrors](references/redirects-and-mirrors.md) for browser navigation. Direct HTTPS media downloads are supported. Streaming manifests, DRM, account-only streams, paywalls and offline-only app downloads are outside the helper's scope. Downloading a video does not grant rights to redistribute it.
 
 Movies use `Title (Year)/Title (Year).mp4`. Episodes use `Series (Year)/Season 01/Series - S01E02 - Episode title.mp4`. Existing files receive a numbered suffix. Partial files and resume metadata remain alongside the destination until completion. A changed or non-resumable source may need a fresh transfer.
 

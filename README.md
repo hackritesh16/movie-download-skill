@@ -55,7 +55,7 @@ The query helper generates searches for official publishers, YouTube, Vimeo, Int
 
 The [source guide](skills/movie-finder-and-downloader/references/websites.md) lists discovery sources and explains how to verify individual download permissions. The [packaged skill](skills/movie-finder-and-downloader/README.md) includes catalog search and a direct-file downloader.
 
-The [yt-dlp supported-sites list](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) describes technical support. Availability, language and resolution vary by title. Protected services may offer their own offline feature. Only download content you are authorized to save.
+The [yt-dlp supported-sites list](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) describes technical support. Availability, language and resolution vary by title. Protected services may offer their own offline feature. See [redirects and mirrors](skills/movie-finder-and-downloader/references/redirects-and-mirrors.md) for user-supplied listings and file hosts.
 
 ## Tests
 
