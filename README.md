@@ -1,3 +1,11 @@
+# Movie Finder and Downloader
+
+The complete installable ChatGPT skill is in [skills/movie-finder-and-downloader](skills/movie-finder-and-downloader/README.md). It includes catalog search, Windows library organization, resumable direct downloads, media validation, examples and a public-sample test report.
+
+The original repository skill and scripts remain available below.
+
+---
+
 # Movie download skill
 
 A portable AI skill for finding video sources, trying candidates and organizing files. On Windows the default destination is `D:\Movies\<title>`. Other platforms require `--root` or `--output`.

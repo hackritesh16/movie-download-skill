@@ -1,0 +1,7 @@
+{
+  "windows_root": "D:\\Movies",
+  "other_root": "Movies",
+  "default_format": "mp4",
+  "request_timeout_seconds": 45,
+  "catalog_limit": 8
+}
