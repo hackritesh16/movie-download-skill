@@ -29,3 +29,5 @@ The agent verifies permissions on the source page before calling the downloader.
 Movies use `Title (Year)/Title (Year).mp4`. Episodes use `Series (Year)/Season 01/Series - S01E02 - Episode title.mp4`. Existing files receive a numbered suffix. Partial files and resume metadata remain alongside the destination until completion. A changed or non-resumable source may need a fresh transfer.
 
 See [examples](references/examples.md) and [test report](references/test-report.md). The catalog integrations use [Internet Archive](https://archive.org/advancedsearch.php) and [Wikimedia Commons](https://www.mediawiki.org/wiki/API:Search). Their metadata can be incomplete or incorrect. YouTube and official publisher searches are performed by the agent's web tools.
+
+See the [source guide](references/websites.md) for official and openly licensed discovery sources and the checks required for each title.
