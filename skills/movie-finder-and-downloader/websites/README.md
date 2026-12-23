@@ -94,3 +94,7 @@ Discovery leads for the skill. Each folder contains `site.json`. Addresses are r
 ## Using the directory
 
 Read the relevant `site.json` when looking for a title. Treat URLs as leads, not proof of availability or permission. A name-only entry can be searched by name. No site was opened or tested for this directory. Follow the skill's existing rules for selecting a source and saving media. Add new folders using a lowercase, hyphenated name and the same JSON fields.
+
+## Adult video sites
+
+See the separate [adult website directory](adult/README.md) for additional unverified entries.

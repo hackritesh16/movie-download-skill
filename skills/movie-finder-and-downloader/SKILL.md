@@ -9,6 +9,8 @@ Turn the request into a title, year, type, season and episode if applicable, lan
 
 The [website directory](websites/README.md) groups reported and user-supplied sites by name. Read relevant `site.json` files as discovery leads. Entries are unverified and do not establish download permission.
 
+For an explicitly requested adult-video search, the [adult website directory](websites/adult/README.md) contains additional unverified leads. Listings do not establish download permission.
+
 ## Find and verify
 
 1. Search the web with the title, year and requested language and quality. Check the publisher or creator's official page first, then official YouTube channels, public-domain archives, Wikimedia Commons and other sources explicitly permitting downloads. Use the agent's web search and browser tools when available. The optional catalog search is `python scripts/search.py --title "Title" --year 2020 --language en --height 1080`.
