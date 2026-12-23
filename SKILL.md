@@ -1,20 +1,16 @@
 ---
 name: movie-download
-description: Find and download authorized movies, videos or direct files using web search, supported sources and fallback attempts. Organize downloads under D:\Movies\Title on Windows.
+description: Find authorized movies, episodes and videos, download available media and organize it under D:\Movies on Windows. Use for video discovery and saving requests.
 ---
 
 # Find and download media
 
-Run commands from the skill directory. Respect the current environment's filesystem permissions.
+Identify the title, year, language, quality and episode details when relevant. Default to 1080p and `D:\Movies\<title>\` on Windows. Use an explicit `--root` on other platforms.
 
-1. Identify the requested title, year, language, quality and destination. Default to 1080p and `D:\Movies\<title>` on Windows. If D: is unavailable, report it and use a destination the user specifies. On other platforms pass `--root`.
-2. If web search is available, run `python scripts/queries.py "TITLE"` for search queries. Search broadly first, then use relevant site queries and alternate title spellings. Search results are leads, not verified files. The user-supplied domains in the query helper may change or be unavailable.
-3. Check results for the requested title, year, language and full runtime. Prefer authorized sources. Use the provider's normal download links or supported media pages. If needed, use the browser to follow ordinary download links and inspect redirects. Never run installers or bypass DRM, paywalls, CAPTCHAs or browser security warnings.
-4. Put candidate media URLs, one per line, in a UTF-8 file. Run `python scripts/try_sources.py --title "TITLE" --sources sources.txt --min-minutes 60` for a feature film. Omit or adjust the minimum for short videos. The helper checks metadata, skips mismatched titles and tries up to eight candidates by default. Set `--max-attempts` to cover the full candidate list. Add `--root` to change the destination.
-5. If sources fail, search for more relevant results and try new URLs. Avoid repeating failed links indefinitely. If a verified direct file URL is unsupported by yt-dlp, use `python scripts/download_file.py "URL" --title "TITLE" --name "filename.ext"`. This saves the file without running it.
-6. Verify the saved path and actual quality and audio when available. Report failures honestly. The scripts cannot access every site or guarantee a 1080p or Hindi track.
+1. Search the web for the title and requested language. Start with the publisher or creator, then check relevant sources in [the source guide](skills/movie-finder-and-downloader/references/websites.md). Generate search terms with `python scripts/queries.py "TITLE" --year 2020 --language Hindi --height 1080`. Omit unknown options.
+2. Search Internet Archive and Wikimedia Commons with `python skills/movie-finder-and-downloader/scripts/search.py --title "TITLE"`. Search official YouTube channels and other publisher pages with the agent's web tools. Verify the individual title, license or permission, runtime, audio and available resolution on the source page.
+3. Prefer a publisher-provided file. Follow ordinary download links and redirects. Use the provider's official offline feature for protected services when available. Avoid installers, ads and misleading buttons. Do not bypass access controls or browser warnings.
+4. For a verified direct file, use the packaged downloader as shown in [the package README](skills/movie-finder-and-downloader/README.md). For an authorized yt-dlp-supported URL, use `python scripts/download.py "URL" --title "TITLE" --height 1080`. For multiple verified candidates, use `python scripts/try_sources.py --title "TITLE" --sources sources.txt`. Try another authorized candidate if one fails.
+5. Verify the saved path and available media properties. Report the source and permission or license, including required attribution. If no authorized download is available, provide legitimate viewing options and explain the limitation.
 
-## Tools
-
-Python 3.10+ and yt-dlp are needed for video extraction. ffmpeg may be needed to merge streams. See README.md for setup. Run `python scripts/sites.py --list` to see installed extractors or `--check URL` to inspect a video without downloading. Agents without web search can use URLs supplied by the user.
-
+Python 3.10+ is required. The root yt-dlp helpers require yt-dlp and may need ffmpeg. The packaged direct downloader uses the standard library. A host must have permission to write to the destination.
